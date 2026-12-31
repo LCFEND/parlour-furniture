@@ -1,0 +1,23 @@
+input, select, textarea { width: 100%; min-height: 44px; padding: .5rem .75rem; border: 1px solid #8f8399; border-radius: 8px; background: #fff; }
+select { width: auto; }
+[aria-invalid='true'] { border-color: var(--danger); border-width: 2px; }
+.field { display: block; margin-bottom: 1.1rem; }
+.field label, .field > [data-label] { display: block; font-weight: 600; margin-bottom: .3rem; }
+.field select { width: 100%; }
+.field__hint { color: var(--ink-soft); font-size: .9rem; margin: .25rem 0 0; }
+.field__error { color: var(--danger); font-weight: 600; margin: .25rem 0 .5rem; }
+.form { max-width: 36rem; margin-bottom: 1.5rem; }
+.form h2 { margin-top: 0; }
+.form__pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0 1rem; }
+.table { width: 100%; border-collapse: collapse; margin: 1.25rem 0; }
+.table th, .table td { text-align: left; padding: .65rem .75rem .65rem 0; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.table__product { display: flex; align-items: center; gap: .9rem; }
+.table__product .picture { width: 68px; flex: none; }
+.price-cell { display: flex; align-items: center; gap: .4rem; }
+.price-cell input { width: 6.5rem; }
+@media (max-width: 640px) {
+  .table--stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .table--stack tr { display: block; padding: .8rem 0; border-bottom: 1px solid var(--line); }
+  .table--stack td { display: flex; align-items: center; gap: .75rem; border: 0; padding: .25rem 0; }
+  .table--stack td[data-label-text]::before { content: attr(data-label-text); color: var(--ink-soft); min-width: 5rem; }
+}
